@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f7f7f7;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    width: 45%;
+    padding: 10px 20px;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.216);
+}
+
+input,button{
+    width: 60%;
+    text-align: center;
+    cursor: pointer;
+}
+
+button{
+    color: white;
+    background-color: dodgerblue;
+    border: none;
+    height: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: rgb(6, 109, 212);
+}
